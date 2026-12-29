@@ -40,6 +40,21 @@ button:hover:not(:disabled){transform:translateY(-1px)}button:disabled{opacity:.
 footer{text-align:center;padding:28px 20px;color:#8b97a9;font-size:12px;border-top:1px solid var(--line);background:#fff}
 @media(max-width:760px){header{height:auto;min-height:70px;padding:14px 20px;gap:12px}.tagline{font-size:11px;text-align:right;max-width:160px}main{margin:38px auto 50px;padding:0 16px}.panel{padding:20px}.hero h1{letter-spacing:-1px}#resultCards{grid-template-columns:1fr}.completeness-card{padding:20px}.actions{justify-content:stretch}.actions button{flex:1}}
 @media print{@page{size:A4;margin:16mm}body{background:#fff;color:#172033;min-height:auto}header{position:static;padding:0 0 14px;border-bottom:1px solid #cbd5e1}main{max-width:none;margin:18px 0;padding:0}main>.panel,.actions,footer{display:none!important}.results{display:block!important;margin:0}.results>.hero{margin:0 0 18px}.completeness-card,.result-card{box-shadow:none;border:1px solid #cbd5e1;break-inside:avoid;page-break-inside:avoid;margin-bottom:10px;padding:14px}#resultCards{display:block}.editable{background:#fff;overflow-wrap:anywhere}button{display:none!important}}
+
+.how-section{margin:54px auto 12px;max-width:900px}
+.section-eyebrow{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--blue);text-align:center;margin-bottom:9px}
+.how-section h2{text-align:center;font-size:clamp(24px,3vw,32px);letter-spacing:-.8px;color:var(--navy);margin-bottom:10px}
+.how-intro{text-align:center;color:var(--muted);font-size:14px;max-width:610px;margin:0 auto 25px}
+.steps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 10px 28px rgba(24,39,75,.045)}
+.step-number{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--blue);font-size:13px;font-weight:800;margin-bottom:15px}
+.step-card h3{font-size:15px;color:var(--navy);margin-bottom:7px}
+.step-card p{font-size:13px;line-height:1.7;color:var(--muted)}
+.value-strip{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:22px auto 0;color:#637188;font-size:12px;font-weight:650}
+.value-strip span:before{content:"✓";color:var(--green);font-weight:900;margin-right:7px}
+@media(max-width:700px){.how-section{margin-top:42px}.steps-grid{grid-template-columns:1fr}.step-card{padding:19px}.value-strip{gap:12px}}
+@media print{.how-section{display:none!important}}
+
 </style>
 </head>
 
@@ -77,6 +92,40 @@ footer{text-align:center;padding:28px 20px;color:#8b97a9;font-size:12px;border-t
 
         <p class="status" id="status" role="status" aria-live="polite"></p>
 
+    </section>
+
+
+    <section class="how-section" aria-labelledby="howTitle">
+        <p class="section-eyebrow">A clearer way to get started</p>
+        <h2 id="howTitle">From rough request to ready-to-review brief</h2>
+        <p class="how-intro">
+            BriefReady helps bring structure to early project conversations,
+            so teams can spot gaps and clarify expectations before work begins.
+        </p>
+
+        <div class="steps-grid">
+            <article class="step-card">
+                <div class="step-number">01</div>
+                <h3>Share the request</h3>
+                <p>Paste the project description as you received it, even if the wording is informal or incomplete.</p>
+            </article>
+            <article class="step-card">
+                <div class="step-number">02</div>
+                <h3>Review the analysis</h3>
+                <p>See identified requirements, unclear details, missing information, deliverables and potential scope risks.</p>
+            </article>
+            <article class="step-card">
+                <div class="step-number">03</div>
+                <h3>Refine the brief</h3>
+                <p>Edit the results, use the clarification questions to guide the next conversation, then copy or export the brief.</p>
+            </article>
+        </div>
+
+        <div class="value-strip" aria-label="BriefReady benefits">
+            <span>Clearer requirements</span>
+            <span>Earlier gap detection</span>
+            <span>More focused conversations</span>
+        </div>
     </section>
 
     <section class="results" id="results">
